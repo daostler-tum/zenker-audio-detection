@@ -64,7 +64,7 @@ zenker-audio-detection/
 
 1. Clone this repository:
 ```bash
-git clone https://github.com/daostler-tum/zenker-audio-detection/edit/main/README.md
+git clone https://github.com/daostler-tum/zenker-audio-detection.git
 cd zenker-audio-detection
 ```
 
