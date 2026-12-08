@@ -64,7 +64,7 @@ zenker-audio-detection/
 
 1. Clone this repository:
 ```bash
-git clone https://github.com/NodOzz/zenker-audio-detection.git
+git clone https://github.com/daostler-tum/zenker-audio-detection/edit/main/README.md
 cd zenker-audio-detection
 ```
 
@@ -463,7 +463,16 @@ python analysis/threshold_sweep/plot_zsr_sweep_metrics.py \
 ## Citation
 
 If you use this code in your research, please cite:
-[BibTeX entry to be added after publication]
+@article{ostler2026deep,
+  title   = {Deep learning for early detection of Zenker's diverticulum based on swallowing sound analysis},
+  author  = {Ostler-Mildner, Daniel and Jell, Alissa and Seibold, Matthias and Feussner, Hubertus and Graf, Simone and Wilhelm, Dirk and Fuchtmann, Jonas},
+  journal = {International Journal of Computer Assisted Radiology and Surgery},
+  year    = {2026},
+  volume  = {21},
+  number  = {7},
+  pages   = {1515--1523},
+  doi     = {10.1007/s11548-026-03727-8}
+}
 
 ## License
 
